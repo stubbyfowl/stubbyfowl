@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-I am a student developer and entrepreneur from Scottsdale, Arizona. I run a web design business helping local small businesses build an online presence and am a co-founder of Arktos Cooling Systems, where I am working on hardware solutions for monitoring and managing circuit board systems.   
+I am a student developer and entrepreneur from Scottsdale, Arizona. I run a web design business helping local small businesses build an online presence and am a co-founder of Arktos Systems, where I am working on hardware solutions for monitoring and managing circuit board systems.   
 Outside of my businesses, I work on independent software and hardware projects, exploring areas like full-stack development, systems programming, and product development. Most of what I learn comes from building things, experimenting, and solving problems as I encounter them.
 
 🔭 &nbsp;I'm currently working on **Building Arktos Cooling Systems, developing PCB monitoring hardware, and growing my web design business**  
